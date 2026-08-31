@@ -1,0 +1,15 @@
+{
+  "_comment": "Replace with real QA pairs from your own indexed documents. 'relevant_sources' should list the filename(s) that legitimately answer the question, used to compute retrieval Recall@k / MRR.",
+  "qa_pairs": [
+    {
+      "question": "What is the refund policy for annual subscriptions?",
+      "relevant_sources": ["policy.pdf"],
+      "reference_answer": "Annual subscriptions can be refunded within 30 days of purchase."
+    },
+    {
+      "question": "Who is responsible for approving expense reports over $5000?",
+      "relevant_sources": ["finance_handbook.docx"],
+      "reference_answer": "Expense reports over $5000 require VP-level approval."
+    }
+  ]
+}
